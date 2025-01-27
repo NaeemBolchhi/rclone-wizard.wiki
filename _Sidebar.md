@@ -1,3 +1,3 @@
 # Navigation
 - [Home](https://github.com/NaeemBolchhi/rclone-wizard/wiki)
-  - asd
+- [Opening RCW](https://github.com/NaeemBolchhi/rclone-wizard/wiki/Opening-RCW)
